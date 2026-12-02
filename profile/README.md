@@ -10,7 +10,7 @@
 
 ---
 
-Vastra is an open-source wardrobe app. Photograph your clothes and it
+Vastra is a wardrobe app. Photograph your clothes and it
 categorises them, suggests outfits for today's weather, and lets you try
 combinations on virtually before you open the closet. It installs as a PWA on
 phones and desktops.
